@@ -4,6 +4,10 @@ A tiny hardware companion for your desk that shows your current Sunsama tasks, l
 
 [Full writeup →](https://marinbenke.dev/en/blog/sunsama-gotchi) · [Web flasher →](https://sunsamagotchi.marinbenke.dev)
 
+<a href="https://tinbazaar.com/product/sunsamagotchi-a-tiny-desk-screen-that-shows-your-sunsama-tasks-and-timer/?via=github"><img src="docs/tinbazaar.svg" alt="Sunsamagotchi on Tinbazaar" height="48"></a>
+
+**Also on Tinbazaar.** Not ready to build one yet? Leave your email on the [Sunsamagotchi page](https://tinbazaar.com/product/sunsamagotchi-a-tiny-desk-screen-that-shows-your-sunsama-tasks-and-timer/?via=github) and Tinbazaar will let you know when there's news.
+
 Runs on an **M5Stack CoreInk** (200×200 e-paper) or **M5StickC Plus2** (135×240 TFT). Built with PlatformIO and Arduino.
 
 The idea came from a simple frustration: in a world full of digital noise, sometimes you just want one small, focused thing telling you what to do next. No browser tab. No notification badge. Just a clock and a list.
