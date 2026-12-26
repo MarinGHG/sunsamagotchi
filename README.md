@@ -2,7 +2,7 @@
 
 A tiny hardware companion for your desk that shows your current Sunsama tasks, lets you check them off, and starts a timer — all synced live with your Sunsama account.
 
-[Full writeup →](https://marinbenke.dev/en/blog/sunsama-gotchi) · [Web flasher →](https://sunsamagotchi.marinbenke.dev)
+Read the [full writeup](https://marinbenke.dev/en/blog/sunsama-gotchi) or flash your own with the [web flasher](https://sunsamagotchi.marinbenke.dev).
 
 <a href="https://tinbazaar.com/product/sunsamagotchi-a-tiny-desk-screen-that-shows-your-sunsama-tasks-and-timer/?via=github"><img src="docs/tinbazaar.svg" alt="Sunsamagotchi on Tinbazaar" height="48"></a>
 
